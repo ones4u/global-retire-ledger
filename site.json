@@ -1,0 +1,31 @@
+{
+  "name": "Global Retire Ledger",
+  "initials": "GR",
+  "title": "Global Retire Ledger — 2026/27 retirement and second-home visa numbers, compared",
+  "tagline": "The income tests, government fees, tax and insurance rules behind retiring abroad — line by line.",
+  "description": "Original English guides comparing 2026/27 retirement and second-home residence visas: Spain's non-lucrative visa, Portugal's D7, Greece's FIP, Malaysia's MM2H and Thailand's O-A and LTR, from official sources.",
+  "author": "Global Retire Ledger",
+  "email": "frise4u@gmail.com",
+  "domain": "ones4u.github.io/global-retire-ledger",
+  "base_path": "/global-retire-ledger",
+  "ga4_id": "",
+  "logo_text": "Global Retire Ledger",
+  "eyebrow": "Spain · Portugal · Greece · Malaysia · Thailand",
+  "headline": "What retiring abroad really asks of your income — line by line.",
+  "subheadline": "Official 2026/27 income tests, government fees, tax treatment and health-insurance rules for retirement and second-home residence visas, checked against the primary sources on 21 December 2026.",
+  "footer_note": "Global Retire Ledger is an independent guide and test edition. It is not immigration, tax, legal or financial advice. Income thresholds, fees and tax rules change with each decree and budget — confirm the current official figure with the consulate or a licensed adviser for your own case.",
+  "disclosure_short": "This site carries no advertising or affiliate links at launch. If partner links are added they will be labelled. See the affiliate disclosure.",
+  "colors": {
+    "accent": "#14524a",
+    "accent_2": "#a15c2f",
+    "paper": "#fbfaf5",
+    "surface": "#f3f2e8",
+    "ink": "#1c211e",
+    "muted": "#5b6660",
+    "line": "#dfe2d6"
+  },
+  "nav_pages": [
+    {"slug": "about", "label": "About"},
+    {"slug": "contact", "label": "Contact"}
+  ]
+}
