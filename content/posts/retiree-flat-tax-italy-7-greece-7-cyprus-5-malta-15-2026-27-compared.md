@@ -117,8 +117,8 @@ The table assumes a single retiree whose only foreign income is a pension, no tr
 | --- | --- | --- | --- | --- | --- |
 | **€30,000** | €2,100 | €2,100 | **€1,250** | about €1,440 (after GESY) | €15,000 |
 | **€60,000** | €4,200 | €4,200 | **€2,750** | about €9,420 | €15,000 |
-| **€100,000** | €7,000 | €7,000 | **€4,750** | about €24,470 | €15,000 |
-| **€120,000** | €8,400 | €8,400 | **€5,750** | about €31,470 | €18,000 |
+| **€100,000** | €7,000 | €7,000 | **€4,750** | about €22,370 | €15,000 |
+| **€120,000** | €8,400 | €8,400 | **€5,750** | about €29,190 | €18,000 |
 
 - **Cyprus is the cheapest on tax for a pension-only retiree** at every income in the table, and especially at the top, because the 5% applies only to the pension above €5,000 while the other foreign income is not in the 5% base. At very low pensions (under about €28,700) the 0%-to-€22,000 ordinary bands can cost less than the 5% option — check both each year.
 - **Italy and Greece cost the same 7%** on a pension-only income, but Greece's version covers *all* foreign income, lasts 15 years rather than 10 and lets you live anywhere; Italy's version offers the Mediterranean south and a 10-year cap.
