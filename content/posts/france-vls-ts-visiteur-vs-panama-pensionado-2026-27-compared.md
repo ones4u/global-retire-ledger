@@ -21,7 +21,7 @@ A retiree with a pension and no local job has two very different doors: **France
 | Initial cost | **€99** long-stay visa fee + **€300** validation tax from 1 May 2026 + service-centre fee | About **USD 1,800–2,500** for a single applicant including a required Panamanian lawyer, translations and certificates (government charges are small) |
 | Initial permit | 1-year VLS-TS; renew as a 1-year visitor card | **Permanent** residence card (no renewal) |
 | Renewal cost | **€250** per year; late filing adds €180 | None |
-| Path to long-term status | After 5 years of continuous residence: **10-year EU long-term residence card** (B1 French + civics exam from 1 January 2026; over-65 adjustments) | Permanent from day one; citizenship possible after five years of residence |
+| Path to long-term status | After 5 years of continuous residence: **10-year EU long-term residence card** (B1 French + civics exam from 1 January 2026; over-65 adjustments) | Permanent from day one; citizenship possible after 5 years counted from the permanent-residence decision (Spanish and other tests; the application includes an express renunciation of the original nationality) |
 | Health cover | Private insurance covering the whole stay is a visa condition; PUMa state cover can open after 3 months of stable residence for an inactive resident | No policy required for the permit; public Caja de Seguro Social or private insurance |
 | Tax on a foreign pension | French tax resident taxed on worldwide income at 0–45% (treaty-dependent); social contributions (CSG/CRDS) apply only if covered by a French mandatory health scheme | Territorial tax: a pension produced abroad is outside Panamanian income tax |
 | Retiree discounts | None specific | Law 6 of 1987 discounts (15% off private hospital bills, 25% off airfare, 50%/30% off hotels, etc.) — **Law 562 of 2026 changes them from 2 May 2027** |
@@ -45,12 +45,12 @@ A retiree with a pension and no local job has two very different doors: **France
 | --- | --- | --- |
 | Long-stay visa application (type D) | **€99** | France-Visas fee table (service-centre fee extra — varies by country, often €40–55) |
 | Validation of the VLS-TS after arrival (within 3 months) | **€300** from **1 May 2026** (was €200) | Service-Public A18881; Oise préfecture notice on the 2026 finance law |
-| First visitor card (if issued after a VLS-TS) | €350 (€300 tax + €50 stamp) | Service-Public F302 |
-| Renewal of the visitor card | **€250** a year (€200 tax + €50 stamp) | Service-Public F302 |
+| First visitor card (no current permit) | €350 (€300 tax + €50 stamp) | Service-Public F302 |
+| Renewal of the visitor card (or a card issued while you hold a valid permit such as a VLS-TS) | **€250** a year (€200 tax + €50 stamp) | Service-Public F302 |
 | Late application | + **€180** regularisation fee, unless force majeure or a valid visa | Service-Public F302 |
 | EU long-term residence card (after 5 years) | Included in the normal card fees; integration conditions | Service-Public F17359 |
 
-- The validation tax is paid online when you validate the visa on ANEF, not at the consulate. Since 1 May 2026 France also raised the tax on the first and renewal residence cards (most categories: €350 first card, €250 renewal).
+- The validation tax is paid online when you validate the visa on ANEF, not at the consulate. Since 1 May 2026 France also raised the tax on the first and renewal residence cards (most categories: €350 first card, €250 renewal). A VLS-TS holder who already has a valid residence document pays the €250 rate when applying for the visitor card.
 - **Renewal window:** apply on ANEF no earlier than **4 months** and no later than **2 months** before the VLS-TS or card expires.
 
 **Health cover.** The visa requires an attestation of health insurance covering the whole stay (CESEDA L. 426-20). France-Visas asks for medical cover in France for the private stay; national pages do not prescribe a single minimum amount (€30,000 is the Schengen short-stay figure, not a long-stay rule), but consulates generally expect an international private medical policy for the full visa period, covering hospitalisation and repatriation.
