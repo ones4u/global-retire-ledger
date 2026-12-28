@@ -1,7 +1,7 @@
 {
   "name": "Global Retire Ledger",
   "initials": "GR",
-  "title": "Global Retire Ledger — 2026/27 retirement and second-home visa numbers, compared",
+  "title": "Global Retire Ledger — retirement and second-home visas",
   "tagline": "The income tests, government fees, tax and insurance rules behind retiring abroad — line by line.",
   "description": "Original English guides comparing 2026/27 retirement and second-home residence visas: Spain's non-lucrative visa, Portugal's D7, Greece's FIP, Malaysia's MM2H and Thailand's O-A and LTR, from official sources.",
   "author": "Global Retire Ledger",
@@ -25,14 +25,25 @@
     "line": "#dfe2d6"
   },
   "nav_pages": [
-    {"slug": "about", "label": "About"},
-    {"slug": "contact", "label": "Contact"}
+    {
+      "slug": "about",
+      "label": "About"
+    },
+    {
+      "slug": "contact",
+      "label": "Contact"
+    }
   ],
   "ebook": {
     "kicker": "Optional companion ebook",
     "title": "The 2027 Global Retirement, Tax & Healthcare Playbook",
     "blurb": "Our 174-page companion to this site: 40+ retirement and second-home routes across Europe, Asia-Pacific, the Americas, the Gulf and Africa, with the verified income tests, state fees, tax rules and health-cover requirements — 26 chapters, 127 tables and a 44-country matrix.",
-    "specs": ["A4 174-page PDF", "EPUB", "51×16 visa & tax matrix CSV", "127 tables"],
+    "specs": [
+      "A4 174-page PDF",
+      "EPUB",
+      "51×16 visa & tax matrix CSV",
+      "127 tables"
+    ],
     "price": "$15",
     "payhip": "https://payhip.com/b/q9rla",
     "note": "Our own companion guide, written by the same team as this site. Optional — every article stays free to read."
