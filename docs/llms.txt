@@ -15,6 +15,7 @@ retirement, retirement visa, tax, 2027, residence permit, immigration, 2026, hea
 
 ## Key guides
 
+- [Moving Abroad with Pets, Furniture and a Car 2026/27: Spain, Portugal, Thailand, Malaysia, Mexico and Panama](https://ones4u.github.io/global-retire-ledger/blog/moving-abroad-pets-household-goods-car-import-duty-relief-2026-27-spain-portugal-thailand-malaysia-mexico-panama/): Duty-free household goods, car import and pet entry rules for retirees moving to Spain, Portugal, Thailand, Malaysia, Mexico and Panama, from the EU regulation and each country's customs.
 - [Banking After You Retire Abroad 2026/27: Accounts, Remittance, CRS and FATCA](https://ones4u.github.io/global-retire-ledger/blog/retiree-banking-abroad-2026-27-accounts-remittance-fx-crs-fatca/): Opening a local account abroad (Thailand, Portugal, Spain, Greece, Malaysia), Wise vs Revolut vs SWIFT costs, €10,000 cash rules, CRS/FATCA and DAC8 reporting, withholding on interest.
 - [Retiring in Switzerland, Austria, Monaco, Andorra, San Marino and Liechtenstein 2026/27](https://ones4u.github.io/global-retire-ledger/blog/retiring-in-switzerland-austria-monaco-andorra-san-marino-liechtenstein-2026-27/): Residence routes, lump-sum taxes and wealth thresholds in six European jurisdictions.
 - [Our New 2027 Companion Ebook: The 2027 Global Retirement, Tax & Healthcare Playbook](https://ones4u.github.io/global-retire-ledger/blog/global-retirement-tax-healthcare-playbook-2027-ebook-announcement/): An announcement from the Global Retire Ledger team: we have published our own 2027 companion book.
@@ -44,7 +45,7 @@ retirement, retirement visa, tax, 2027, residence permit, immigration, 2026, hea
 - Sitemap: https://ones4u.github.io/global-retire-ledger/sitemap.xml
 - Contact: contact@ones4u.github.io
 - Language: English (en)
-- Guides are published daily; the newest guide is dated 2026-12-29.
+- Guides are published daily; the newest guide is dated 2026-12-30.
 
 ## Citation
 
