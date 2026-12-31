@@ -160,7 +160,7 @@ Malaysia has been the simplest of these six for foreign-source income since 2022
 
 ## 8. Mexico: home, not days — and a pension exemption written for Mexican pensions
 
-Mexico's test is different from every other country here. Under Article 9 of the Federal Tax Code (CFF), you are a **tax resident if you have established your home (*casa habitación*) in Mexico**; if you also keep a home abroad, you are resident when your centre of vital interests is in Mexico (for example, more than 50% of your income from Mexican sources, or your main professional activity in Mexico). Days in the country are not the test. Residents are taxed on worldwide income.
+Mexico's test is different from every other country here. Under Article 9 of the Federal Tax Code (CFF), you are a **tax resident if you have established your home (casa habitación) in Mexico**; if you also keep a home abroad, you are resident when your centre of vital interests is in Mexico (for example, more than 50% of your income from Mexican sources, or your main professional activity in Mexico). Days in the country are not the test. Residents are taxed on worldwide income.
 
 | 2026 annual rate (MXN) | Tax on lower limit (MXN) | Rate on excess |
 | --- | --- | --- |
