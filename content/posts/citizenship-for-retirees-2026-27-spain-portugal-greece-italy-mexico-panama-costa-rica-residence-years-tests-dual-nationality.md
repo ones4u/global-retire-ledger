@@ -177,7 +177,7 @@ Costa Rica's Constitution (article 14) and the Ley de Opciones y Naturalizacione
 - Spain — Ministry of Justice, "Solicitud de nacionalidad española por residencia": https://www.mjusticia.gob.es/ciudadania/tramites/solicitud-nacionalidad-espanola-residencia
 - Spain — Punto de Acceso General, "Acquiring nationality" (updated 27 November 2026): https://administracion.gob.es/en/tu-espacio-europeo/derechos-obligaciones/ciudadanos/residencia/obtencion-nacionalidad
 - Spain — Real Decreto 1004/2015 (BOE-A-2015-12047), Article 6 (DELE A2, CCSE; list of countries exempt from DELE): https://www.boe.es/buscar/act.php?id=BOE-A-2015-12047
-- Spain — Comunidad de Madrid, nationality procedures (updated 20 March 2026): https://www.comunidad.madrid/justicia/tramites-nacionalidad
+- Spain — Consular services, "Spanish nationality by residence": https://www.exteriores.gob.es/en/ServiciosAlCiudadano/Paginas/Servicios-consulares.aspx?scca=Nacionalidad&scco=Estados+Unidos&scd=180&scs=Nacionalidad+espa%C3%B1ola+por+residencia
 - Portugal — Lei Orgânica n.º 1/2026 of 18 May 2026 (Diário da República No. 95, 18 May 2026): https://files.dre.pt/gratuitos/1s/2026/05/09500.pdf
 - Portugal — Lei Orgânica n.º 1/2026, consolidated article 6 (DGSL): https://dgsl.pt/legislacao/lei-organica_1-2026/artigo/anexo-6
 - Portugal — Decreto-Lei n.º 234/2026 (Nationality Regulation; new tests and descendant route): https://dgsl.pt/legislacao/decreto-lei_234-2026/artigo/3
