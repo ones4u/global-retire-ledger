@@ -170,8 +170,6 @@ Costa Rica's Constitution (article 14) and the Ley de Opciones y Naturalizacione
 
 **Is my time as a tourist counted?** No. Only legal residence counts, and only the categories listed in each country's law; and long gaps or absences can reset or disqualify the period (Greece 183 days a year in practice; Mexico no more than six months abroad in the two years before applying).
 
-**Does getting citizenship make me liable for military service or other obligations?** Greece and Italy have obligations tied to citizenship (Greece: military service rules for male citizens under 45; Italy: the oath). Check the current rules before naturalizing — this guide does not cover them.
-
 ## Official sources
 
 - Spain — Ministry of Justice, "Solicitud de nacionalidad española por residencia": https://www.mjusticia.gob.es/ciudadania/tramites/solicitud-nacionalidad-espanola-residencia
